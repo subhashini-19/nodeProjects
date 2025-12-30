@@ -1,0 +1,9 @@
+<script>
+    const urlParams = new URLSearchParams(window.location.search);
+    const greeting = urlParams.get('greeting') || 'Hello';
+    document.getElementById('message').innerText = greeting;
+  </script>
+  
+  <body>
+    <h1 id="message"></h1>
+  </body>

@@ -1,0 +1,21 @@
+GET http://localhost:3000/subscribers
+
+###
+GET http://localhost:3000/subscribers/name?name=hello <b>world</b> <script>alert(1)</script>
+
+
+
+###
+GET  http://localhost:3000/subscribers/body
+Content-Type: application/json
+
+{
+    "input" : "<script>alert('hacked!')</script> Hello"
+}
+
+
+###
+GET  http://localhost:3000/external
+
+
+

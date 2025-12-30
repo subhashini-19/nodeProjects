@@ -1,0 +1,95 @@
+GET http://localhost:3000/health
+
+###
+GET http://localhost:3000/users/2
+
+
+
+###
+PUT http://localhost:3000/users/2
+Content-Type: application/json
+
+{
+    "id" : 2,
+    "name" : "abirami"
+}
+
+###
+DELETE http://localhost:3000/users/132
+
+
+
+
+
+###
+POST http://localhost:3000/users
+Content-Type: application/json
+
+{
+    "id" : 2,
+    "name" : "subha"
+}
+
+###
+POST http://localhost:3000/login
+Content-Type: application/json
+
+{
+    "username" : "iniyan",
+    "password" : "feb8"
+}
+
+
+###
+POST http://localhost:3000/comments
+Content-Type: application/json
+
+{ "text": "hello <script>alert(1)</script>" }
+
+
+###
+GET http://localhost:3000/comments/1
+
+
+
+###
+GET http://localhost:3000/secure
+Content-Type: application/json
+Authorization: B
+
+
+###
+POST http://localhost:3000/products
+Content-Type: application/json
+
+{
+    "name" : "phone",
+    "price": 25
+}
+
+
+
+
+###
+
+GET http://localhost:3000/products
+
+
+
+###
+
+PUT http://localhost:3000/products/1
+Content-Type: application/json
+
+{
+    "name" : "laptop78"
+}
+
+
+
+###
+
+GET http://localhost:3000/external-news
+
+
+

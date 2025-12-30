@@ -1,0 +1,15 @@
+{
+  "name": "jsnsd-microservices",
+  "version": "1.0.0",
+  "description": "JSNSD Chapter 7 Microservices Example",
+  "main": "improvedCombine.js",
+  "scripts": {
+    "start:color": "node service1.js",
+    "start:brand": "node service2.js",
+    "start:aggregator": "node improvedCombine.js"
+  },
+  "dependencies": {
+    "axios": "^1.11.0",
+    "express": "^4.21.2"
+  }
+}

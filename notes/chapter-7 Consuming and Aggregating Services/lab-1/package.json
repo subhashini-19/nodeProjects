@@ -1,0 +1,21 @@
+{
+  "name": "lab-1",
+  "version": "1.0.0",
+  "main": "bicycle-service.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start:one": "node boat-service.js",
+    "start:two": "node brand-service.js",
+    "start": "node working.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "http-errors": "^2.0.0"
+  }
+}
